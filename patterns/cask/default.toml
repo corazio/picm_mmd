@@ -1,0 +1,8 @@
+embed_dim = 256
+causal_layers = 4
+deeponet_dim = 128
+ferro_hidden = 128
+ferro_heads = 8
+ferro_layers = 4
+prior_alpha = 0.3
+tau_threshold = 1.2

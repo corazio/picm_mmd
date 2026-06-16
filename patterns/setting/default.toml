@@ -1,0 +1,8 @@
+lr = 0.0003
+min_lr = 0.00001
+warmup_epochs = 100
+coupling_epochs = 200
+total_epochs = 580
+expression_batch = 16
+patience = 50
+lambda_ns = 0.1

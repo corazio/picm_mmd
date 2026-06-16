@@ -1,0 +1,6 @@
+n_samples = 60
+n_genes = 2143
+n_geometries = 1200
+n_points = 256
+ferro_nodes = 1248
+ferro_relations = 3
